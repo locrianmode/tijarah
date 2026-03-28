@@ -32,7 +32,7 @@
 
 ## Test a single website
 
-Using VS Code REST Client extension, test adding a single website:
+Using VS Code REST Client extension, or Intellij (Ultimate) HTTP Client, test adding a single website:
 ```
 POST http://localhost:8080/api/business
 Content-Type: application/json
@@ -41,7 +41,7 @@ Content-Type: application/json
   "url": "http://stellarcg.com/"
 }
 ```
-There is a scheduler that runs every 10 seconds to scrape (using firecrawl) the website, summarize the content and save it to the database.
+There is a scheduler that runs every 10 seconds to scrape (using firecrawl) an added website, summarize the content and save it to the database.
 Depending on the size of the website, and your hardware (CPU/GPU), the processing may take longer to complete.
 
 Test that the website has been added:
@@ -49,3 +49,13 @@ Test that the website has been added:
 GET http://localhost:8080/api/business
 Content-Type: application/json
 ```
+
+## Roadmap
+
+- [ ] Use [Astro](https://astro.build) to build the frontend.
+- [ ] Search engine (elasticsearch)
+- [ ] RAG features
+- [ ] AI Chat interface
+
+
+
