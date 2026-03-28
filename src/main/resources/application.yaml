@@ -1,0 +1,25 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: tijarah
+  threads:
+    virtual:
+      enabled: true
+  mvc:
+    async:
+      request-timeout: 180000
+
+#  datasource:
+#    username: myuser
+#    password: secret
+#    url: jdbc:postgresql://localhost:5432/mydatabase
+#    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+logging:
+  level:
+    info.ilham.tijarah: debug
+    root: warn

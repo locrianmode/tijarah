@@ -1,0 +1,68 @@
+POST http://192.168.0.9:3002/v2/crawl
+Content-Type: application/json
+
+{
+  "url": "https://themuslimbusinesses.com"
+}
+
+###
+
+POST http://192.168.0.9:3002/v2/scrape
+Content-Type: application/json
+
+{
+  "url": "https://themuslimbusinesses.com",
+  "formats": ["markdown", "summary"]
+}
+
+###
+
+POST http://localhost:3002/v2/scrape
+Content-Type: application/json
+
+{
+  "url": "https://themuslimbusinesses.com",
+  "formats": ["markdown", "summary"],
+  "timeout": 180000
+}
+
+###
+
+POST http://localhost:3002/v2/scrape
+Content-Type: application/json
+
+{
+  "url": "http://stellarcg.com",
+  "formats": ["markdown", "summary"],
+  "timeout": 180000
+}
+
+
+###
+
+POST http://192.168.0.9:3000/api/init-db
+
+
+###
+
+POST http://localhost:8080/api/business
+Content-Type: application/json
+
+{
+  "url": "https://themuslimbusinesses.com"
+}
+
+###
+
+POST http://localhost:8080/api/business
+Content-Type: application/json
+
+{
+  "url": "http://stellarcg.com/"
+}
+
+
+###
+
+GET http://localhost:8080/api/business
+Content-Type: application/json
