@@ -52,10 +52,5 @@ Content-Type: application/json
 
 ## Roadmap
 
-- [ ] Use [Astro](https://astro.build) to build the frontend.
-- [ ] Search engine (elasticsearch)
-- [ ] RAG features
-- [ ] AI Chat interface
-
 
 
